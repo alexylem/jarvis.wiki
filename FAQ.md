@@ -1,3 +1,3 @@
-# FAQ
+# Questions fréquentes
 
 1. 
