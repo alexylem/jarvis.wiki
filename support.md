@@ -8,9 +8,11 @@
 
 ## Un problème avec Jarvis?
 
-1. Vérifiez d'abord dans les [Problèmes connus](https://github.com/alexylem/jarvis/issues?utf8=%E2%9C%93&q=label%3Abug%20)
-2. Créer [un nouveau ticket](https://github.com/alexylem/jarvis/issues/new)
-3. Ne pas me contacter directement par email (sauf à mon initiative) merci 👍 
+1. Vérifier d'abord que votre version de Jarvis est à jour
+2. Ensuite, rechercher dans les [Problèmes connus](https://github.com/alexylem/jarvis/issues?utf8=%E2%9C%93&q=label%3Abug%20)
+3. Enfin, créer [un nouveau ticket](https://github.com/alexylem/jarvis/issues/new)
+
+> Ne pas me contacter directement par email (sauf à mon initiative) merci 👍 
 
 ## Demander une nouvelle fonctionnalité?
 
@@ -25,7 +27,7 @@
 * Parlez-en autour de vous
 * [Marquez le Repo comme favori](https://github.com/alexylem/jarvis) on GitHub - Voir [les Stargazes](https://github.com/alexylem/jarvis/stargazers)
 * Aidez-moi à [répondre aux questions](https://disqus.com/home/discussion/coinche/jarvis/) sur le fil de discussion
-* 🍺  [Payer moi une bière](https://www.paypal.com/fr/webapps/mpp/send-money-online) (alexandre point mely arobase gmail point com)
+* 🍺  [Payer moi une bière](https://www.paypal.com/fr/webapps/mpp/send-money-online) (alexandre point mely arobase gmail point com) - Voir [les donateurs](credits)
 
 ## Me contacter
 
