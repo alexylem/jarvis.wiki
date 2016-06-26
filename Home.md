@@ -1,29 +1,31 @@
-Jarvis.sh is a dead simple configurable multi-lang jarvis-like bot
+Jarvis.sh est un assistant vocal ultra-léger et multi-langue.
 
-Meant for home automation running on slow computer (ex: Raspberry Pi)
+Imaginé pour la domotique, il peut tourner sur des [systèmes peu gourmands](prerequisites) en énergie (ex: Raspberry Pi)
 
-It has few dependencies and uses online speech recognition & synthesis
+Très facile à utiliser, il vous laisse le choix du moteur de [reconnaissance](stt) et de [synthèse vocale](tts) et les installe pour vous.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/27E_BK1rUKI" frameborder="0" allowfullscreen></iframe>
-			
-Example of usage (spoken) and console output:
+**Vidéo de démonstration** (cliquer pour ouvrir):
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/27E_BK1rUKI/0.jpg)](https://www.youtube.com/watch?v=27E_BK1rUKI)
+
+Exemple d'utilisation (la dictée est vocale) et affichage dans la console:			
 ```bash
 $> ./jarvis.sh
-+----------------------------------------------+
-| >_ JARVIS - http://alexylem.github.io/jarvis |
-| by Alexandre Mély - alexandre.mely@gmail.com |
-+----------------------------------------------+
-JARVIS: Good morning Alex # parametric welcome phrase
-JARVIS: Waiting to hear 'JARVIS' # always listening mode, magic word is JARVIS
-Alex: @--@@--BlahBlah-- # ignored background noise and discussion
-Alex: Hey Jarvis? # magic word has been heard
-JARVIS: Yes? # parametric magic word response, entering conversation mode
-Alex: Switch on the lights please # here is the order
-JARVIS: Okay # order "*ON*LIGHT*" recognized, executing coresponding command: echo pl a1 on | nc localhost 1099
-Alex: Thank you! # still in conversation mode (timeout is 10sec, or say "cancel", parametric too)
-JARVIS: At your disposal # order "*THANK*" recognized, executing corresponding command: say "At your disposal"
-Alex: # 10 secs elapsed with no order
-JARVIS: Waiting to hear 'JARVIS' # end of conversation mode, magic word to be said again
++-----------------------------------------+
+| JARVIS by Alexandre Mély                |
+| https://github.com/alexylem/jarvis/wiki |
++-----------------------------------------+
+JARVIS: Bonjour Alex # phrase de bienvenue configurable
+JARVIS: Waiting to hear 'JARVIS' # écoute permanente, le mot magique est JARVIS
+Alex: @--@@--BlahBlah-- # bruit de fonds et discussions ignorés
+Alex: Hé Jarvis? # le mot magique a été entendu
+JARVIS: Oui? # réponse configurable, on entre en mode conversation
+Alex: Allume la lumière s'il te plait # voici un ordre
+JARVIS: Ok # Ordre "*ALLUME*LUMIERE*" reconnu, execute la commande correspondante: echo pl a1 on | nc localhost 1099
+Alex: Merci! # toujours en mode conversation (timeout de 10sec, ou dire "Annuler", aussi configurable)
+JARVIS: Avec plaisir # Ordre "*MERCI*" reconnu, execute la commande correspondante: say "Avec plaisir"
+Alex: # 10 secs s'écoulent sans nouvel ordre
+JARVIS: Waiting to hear 'JARVIS' # fin du mode conversation, le mot magique doit être à nouveau entendu
 ```
 
 > You can customize Jarvis a lot: his name, how he reacts and what he can do.
