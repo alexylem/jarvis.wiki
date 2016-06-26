@@ -1,5 +1,28 @@
 # Utilisation
 
+Pour exécuter Jarvis:
 ```
-./jarvis.sh
+$> ./jarvis.sh
+```
+
+![capture d ecran 2016-06-26 a 20 49 39](https://cloud.githubusercontent.com/assets/11017174/16364096/9108a5e0-3bdf-11e6-93e3-8a9bc20b2484.png)
+
+Jarvis offre des options de démarrage supplémentaire, visible avec `-h`
+```
+$> ./jarvis.sh -h
+
+    Usage: jarvis.sh [-bihlns:]
+
+    Jarvis.sh is a lightweight configurable multi-lang jarvis-like bot
+    Meant for home automation running on slow computer (ex: Raspberry Pi)
+    It installs automatically speech recognition & synthesis engines of your choice
+    
+    Main options are now accessible through the application menu
+    
+    -b  run in background (no menu, continues after terminal is closed)
+    -i  install (dependencies, pocketsphinx, setup)
+    -h  display this help
+    -l  directly listen for one command (ex: launch from physical button)
+    -n  directly start jarvis without menu
+    -s  just say something and exit, ex: jarvis.sh -s "hello world"
 ```
