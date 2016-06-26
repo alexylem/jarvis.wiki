@@ -17,7 +17,7 @@ $> ./jarvis.sh
 +-----------------------------------------+
 JARVIS: Bonjour Alex # phrase de bienvenue configurable
 JARVIS: Waiting to hear 'JARVIS' # écoute permanente, le mot magique est JARVIS
-Alex: @--@@--BlahBlah-- # bruit de fonds et discussions ignorés
+Alex: @--@@--BlahBlah-- # bruits de fond et discussions ignorés
 Alex: Hé Jarvis? # le mot magique a été entendu
 JARVIS: Oui? # réponse configurable, on entre en mode conversation
 Alex: Allume la lumière s'il te plait # voici un ordre
@@ -28,6 +28,6 @@ Alex: # 10 secs s'écoulent sans nouvel ordre
 JARVIS: Waiting to hear 'JARVIS' # fin du mode conversation, le mot magique doit être à nouveau entendu
 ```
 
-> You can customize Jarvis a lot: his name, how he reacts and what he can do.
+> Jarvis est extrêmement personnalisable: son nom, comment il réagit et ce qu'il sait faire.
 
 Etape suivante: [Pré-requis](prerequisites)
