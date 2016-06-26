@@ -16,8 +16,8 @@ $> ./jarvis.sh
 
 ![capture d ecran 2016-06-26 a 20 49 39](https://cloud.githubusercontent.com/assets/11017174/16364096/9108a5e0-3bdf-11e6-93e3-8a9bc20b2484.png)
 
-Voici un exemple de ce qui s'affiche dans la console avec une utilisation normale.  
-Ce qui est dicté par vous et prononcé par Jarvis sont retranscris.
+Voici un exemple commenté de ce qui s'affiche avec une utilisation normale.  
+Ce qui est dicté par vous et prononcé par Jarvis sont retranscris dans la console:
 
 ```bash
 JARVIS: Bonjour Alex # phrase de bienvenue (configurable)
@@ -26,16 +26,20 @@ Alex: @--@@--BlahBlah-- # bruits de fond et discussions ignorés
 Alex: Hé Jarvis? # le mot magique a été entendu
 JARVIS: Oui? # réponse configurable, on entre en mode conversation
 Alex: Allume la lumière s il te plait # voici un ordre
-JARVIS: Ok # Ordre "*ALLUME*LUMIERE*" reconnu, execute la commande correspondante: echo pl a1 on | nc localhost 1099
-Alex: Merci! # toujours en mode conversation (timeout de 10sec, ou dire "Annuler", aussi configurable)
-JARVIS: Avec plaisir # Ordre "*MERCI*" reconnu, execute la commande correspondante: say "Avec plaisir"
+# Ordre "*ALLUME*LUMIERE*" reconnu, execute la commande correspondante: echo pl a1 on | nc localhost 1099; say "Ok"
+JARVIS: Ok
+# toujours en mode conversation (timeout de 10sec, ou dire "Annuler", aussi configurable)
+Alex: Merci! # voici un ordre
+# Ordre "*MERCI*" reconnu, execute la commande correspondante: say "Avec plaisir"
+JARVIS: Avec plaisir 
 Alex: # 10 secs s'écoulent sans nouvel ordre
-JARVIS: Waiting to hear 'JARVIS' # fin du mode conversation, le mot magique doit être à nouveau entendu
+# fin du mode conversation (timeout)
+JARVIS: Waiting to hear 'JARVIS' # le mot magique doit être à nouveau entendu
 ```
 
 Jarvis est **extrêmement personnalisable**: son nom, [ce qu'il comprends et exécute](commands) mais aussi [ce sur quoi il vous notifie spontanément](events).
 
-> Alors, prêt à essayer Jarvis? c'est parti!
+> Alors, prêt à essayer Jarvis? c'est parti! 😄 
 
 Première étape: [Pré-requis](prerequisites)
 
