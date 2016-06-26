@@ -1,0 +1,5 @@
+# Utilisation
+
+```
+./jarvis.sh
+```
