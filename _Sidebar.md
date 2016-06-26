@@ -8,4 +8,4 @@
 * [Évènements déclencheurs](events)
 * [Support](support)
 * [Remerciement](credits)
-* [Discussion](https://disqus.com/home/discussion/coinche/jarvis/)
+* :speech_balloon: [Discussion](https://disqus.com/home/discussion/coinche/jarvis/)
