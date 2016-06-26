@@ -25,7 +25,7 @@ JARVIS: Waiting to hear 'JARVIS' # écoute permanente, le mot magique est JARVIS
 Alex: @--@@--BlahBlah-- # bruits de fond et discussions ignorés
 Alex: Hé Jarvis? # le mot magique a été entendu
 JARVIS: Oui? # réponse configurable, on entre en mode conversation
-Alex: Allume la lumière s'il te plait # voici un ordre
+Alex: Allume la lumière s il te plait # voici un ordre
 JARVIS: Ok # Ordre "*ALLUME*LUMIERE*" reconnu, execute la commande correspondante: echo pl a1 on | nc localhost 1099
 Alex: Merci! # toujours en mode conversation (timeout de 10sec, ou dire "Annuler", aussi configurable)
 JARVIS: Avec plaisir # Ordre "*MERCI*" reconnu, execute la commande correspondante: say "Avec plaisir"
