@@ -1,0 +1,40 @@
+# Évènements déclencheur
+
+Les `Events` vous permettent d'indiquer à Jarvis ce qu'il doit surveiller et comment vous informer spontanément d'information ou d'évènements particulier.
+
+Vous définir des évènements en sélectionnant `Events` depuis le menu principal.
+
+```bash
+# Jarvis Events
+# Add your events according to format at bottom
+# Remove the leading # to enable a rule
+# Format:
+# Minutes Hours DayofMth Months DaysofWk Command to execute
+# 
+# Amounts formats: * (all), */2 (every 2), 1,2 (1 and 2), 1-3 (from 1 to 3)
+# Shortcuts: @reboot, @yearly, @annually, @monthly, @weekly, @daily    , @midnight, @hourly
+#
+#                                                 LEGEND
+#    ____________________________________________ Minutes (0-59)
+#   |        ____________________________________ Hours (0-23)
+#   |       |        ____________________________ Days of Month (1-31)
+#   |       |       |        ____________________ Months (1-12)
+#   |       |       |       |        ____________ Days of Week (0-6, 0 is Sun)
+#   |       |       |       |       |         ___ Command to execute
+#___|_______|_______|_______|_______|________|_________________________________
+#                            Examples
+#---|-------|-------|-------|-------|--------|---------------------------------
+#   0       0       1,15    *       *       echo "On 1st and 15th of every month at 0am"
+#   30      6       *       *       1-5     echo "Every weekday at 6h30"
+#   */10    *       *       *       *       echo "Every 10 mins"
+#   0       8       30      7       *       echo "On July 30th at 8h"
+#   @reboot                                 echo "At system startup"
+#___|_______|_______|_______|_______|________|_________________________________
+#            Your events below (Remove leading # to enable)
+#---|-------|-------|-------|-------|--------|---------------------------------
+#   @reboot                                 ~/jarvis/jarvis.sh
+#   0       8       *       *       *       ~/jarvis/jarvis.sh -s "Prévision météo pour aujourd'hui: `wget -q -O- \"www.accuweather.com/fr/fr/grasse/136438/weather-forecast/136438\" | awk -F\' '/acm_RecentLocationsCarousel\.push/{print $14\" avec une température de \"$10\" degrés\" }'| head -1`"
+#   0       7-21    *       *       *       ~/jarvis/jarvis.sh -s "Il est `date +\%_H` heures"
+#   1       7-21    *       *       *       nb=`curl -u username:password --silent "https://mail.google.com/mail/feed/atom" | sed -n "s/.*<fullcount>\(.*\)<\/fullcount>.*/\1/p"`; [ $nb -ne 0 ] && ~/jarvis/jarvis.sh -s "Alex, vous avez $nb emails non lus"
+#   @midnight                               wget -qO /dev/null "http://mywebsite.com/backup"
+```
