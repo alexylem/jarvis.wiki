@@ -1,9 +1,28 @@
-* Check out the [Documentation](#usage)
-* A question? Please [post a comment](#disqus_thread) below
-* [Report an issue](https://github.com/alexylem/jarvis/issues/new)
-* [Submit a feature request](https://github.com/alexylem/jarvis/issues/new)
-> *Jarvis* is built with :heart: on my own time, any kind of support is more than welcome:
-* Spread the word using the [share option](#disqus_thread) below
-* [Star the Repo](https://github.com/alexylem/jarvis) on GitHub
-* [Contribute to Jarvis]() and join the team
-* <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top"><input type="hidden" name="" value="_s-xclick"><input type="hidden" name="hosted_button_id" value="KUY4CUFXEYDR2"><input type="image" src="http://megaicons.net/static/img/icons_sizes/40/110/32/paypal-icon.png" border="0" name="submit"> Pay me a beer</form>
+# Support
+
+## Une question?
+
+1. La majorité des questions sont adressées dans ce wiki. Merci de d'abord le lire 😄 
+2. Ensuite, vérifiez les [Question fréquemment posées](faq)
+2. Enfin, poser une question dans le [fil de discussion](https://disqus.com/home/discussion/coinche/jarvis/)
+
+## Un problème avec Jarvis?
+
+1. Vérifiez d'abord dans les [Problèmes connus](https://github.com/alexylem/jarvis/issues?utf8=%E2%9C%93&q=label%3Abug%20)
+2. Créer [un nouveau ticket](https://github.com/alexylem/jarvis/issues/new)
+3. Ne pas me contacter directement par email (sauf à mon initiative) merci 👍 
+
+## Demander une nouvelle fonctionnalité?
+
+1. Vérifiez d'abord dans les [Demandes en cours](https://github.com/alexylem/jarvis/labels/enhancement)
+2. Créer [un nouveau ticket](https://github.com/alexylem/jarvis/issues/new)
+
+## Contribuer
+
+*Jarvis* is conçu avec ❤ sur mon temps perso, votre aide est plus que bienvenue:
+
+* Partagez [mes videos de Jarvis](https://www.youtube.com/watch?v=27E_BK1rUKI&list=PLrwMjL8c6LcrQvVeE0hCUar4R5RUw4B2r) avec vos amis
+* Parlez-en autour de vous
+* [Marquez le Repo comme favori](https://github.com/alexylem/jarvis) on GitHub
+* Aidez-moi à [répondre aux questions](https://disqus.com/home/discussion/coinche/jarvis/) sur le fil de discussion
+* 🍺  [Payer moi une bière](https://www.paypal.com/fr/webapps/mpp/send-money-online) (alexandre point mely arobase gmail point com)
