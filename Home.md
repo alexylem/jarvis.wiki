@@ -11,10 +11,11 @@ Très facile à utiliser, il vous laisse le choix du moteur de [reconnaissance](
 Exemple d'utilisation (la dictée est vocale) et affichage dans la console:			
 ```bash
 $> ./jarvis.sh
-+-----------------------------------------+
-| JARVIS by Alexandre Mély                |
-| https://github.com/alexylem/jarvis/wiki |
-+-----------------------------------------+
+```
+
+![capture d ecran 2016-06-26 a 20 49 39](https://cloud.githubusercontent.com/assets/11017174/16364096/9108a5e0-3bdf-11e6-93e3-8a9bc20b2484.png)
+
+```
 JARVIS: Bonjour Alex # phrase de bienvenue configurable
 JARVIS: Waiting to hear 'JARVIS' # écoute permanente, le mot magique est JARVIS
 Alex: @--@@--BlahBlah-- # bruits de fond et discussions ignorés
