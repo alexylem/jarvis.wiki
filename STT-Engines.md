@@ -17,7 +17,7 @@ Voici un tableaux comparatif des STT ainsi que leur utilisation recommandée:
 | Réactivité    | 😄 Très rapide  | 😐 Bonne       | 😐 Bonne          | 😄 Bonne        |
 | Pour Mot-clé  | ✔               | ✔             |                   |                 |
 | Pour Commandes|                 |               | ✔                 | ✔               |
-| Notre Choix   | Mot clé         |               | Commandes         |                 |
+| Notre Choix   | 👍 Mot clé      |               | 👍 Commandes       |                 |
 
 ## Sélectionner dans Jarvis
 
