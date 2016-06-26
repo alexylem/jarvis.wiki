@@ -1,1 +1,1 @@
-Jarvis by Alexandre Mély
+Jarvis by Alexandre Mély - License [MIT](https://github.com/alexylem/jarvis/blob/master/LICENSE.md)
