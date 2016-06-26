@@ -10,7 +10,7 @@ cd jarvis/
 Suivez les étapes d'installation:
 - Vérification des dépendances techniques
 - Configuration générale
-- Choix des moteurs de reconnaissance et synthèse vocale
+- Choix des moteurs de [reconnaissance vocale](stt) et de [synthèse vocale](tts)
 - Installation automatique des moteurs choisis
 - Détection et test des enceintes et du micro
 
