@@ -4,5 +4,7 @@
 * [Utilisation](usage)
 * [Reconnaissance vocale](stt)
 * [Synthèse vocale](tts)
+* [Commandes](commands)
+* [Évènements déclencheurs](events)
 * [Support](support)
 * [Remerciement](credits)
