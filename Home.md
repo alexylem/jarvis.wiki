@@ -37,7 +37,7 @@ Alex: # 10 secs s'écoulent sans nouvel ordre
 JARVIS: Waiting to hear 'JARVIS' # le mot magique doit être à nouveau entendu
 ```
 
-Jarvis est **extrêmement personnalisable**: son nom, [ce qu'il comprends et exécute](commands) mais aussi [ce sur quoi il vous notifie spontanément](events).
+Jarvis est **extrêmement personnalisable**: son nom, [ce qu'il comprend et exécute](commands) mais aussi [ce sur quoi il vous notifie spontanément](events).
 
 > Alors, prêt à essayer Jarvis? c'est parti! 😄 
 
