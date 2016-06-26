@@ -4,8 +4,8 @@ Un moteur Speech-To-Text permet de transcrire un flux sonore en texte.
 
 ## Comparatif
 
-Jarvis supports un certain nombre de STT pour la reconnaissance du mot clé (ex: *JARVIS*) et la reconnaissance des commandes (ex: *Allume le bar*).
-Voici un tableaux comparatif des STT ainsi que leur utilisation recommandée:
+Jarvis propose un certain nombre de STT pour la reconnaissance du mot clé (ex: *JARVIS*) et la reconnaissance des commandes (ex: *Allume le bar*).
+Voici un tableau comparatif des STT ainsi que leur utilisation recommandée:
 
 |               | SnowBoy         | PocketSphinx  | Google Speech API | Wit             |
 |---------------|-----------------|---------------|-------------------|-----------------|
