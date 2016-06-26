@@ -25,7 +25,7 @@
 
 * Partagez [mes videos de Jarvis](https://www.youtube.com/watch?v=27E_BK1rUKI&list=PLrwMjL8c6LcrQvVeE0hCUar4R5RUw4B2r) avec vos amis
 * Parlez-en autour de vous
-* [Marquez le Repo comme favori](https://github.com/alexylem/jarvis) on GitHub - Voir [les Stargazes](https://github.com/alexylem/jarvis/stargazers)
+* [Marquez le Repo comme favori](https://github.com/alexylem/jarvis) on GitHub - Voir [les Stargazers](https://github.com/alexylem/jarvis/stargazers)
 * Aidez-moi à [répondre aux questions](https://disqus.com/home/discussion/coinche/jarvis/) sur le fil de discussion
 * 🍺  [Payer moi une bière](https://www.paypal.com/fr/webapps/mpp/send-money-online) (alexandre point mely arobase gmail point com) - Voir [les donateurs](credits)
 
