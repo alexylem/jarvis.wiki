@@ -1,5 +1,9 @@
 # Installation
 
+**Vidéo d'installation** (ne reflète pas la dernière version de Jarvis):
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/VPqjIUuE_So/0.jpg)](https://www.youtube.com/watch?v=VPqjIUuE_So)
+
 1. Vérifier que les [pré-requis](prerequisites) sont satisfaits
 2. Ouvrez un terminal ou connectez-vous en SSH, puis exécutez les commandes suivantes:
 ```
