@@ -1,4 +1,4 @@
-# Évènements déclencheur
+# Évènements déclencheurs
 
 Les `Events` vous permettent d'indiquer à Jarvis ce qu'il doit surveiller et comment vous informer spontanément d'information ou d'évènements particulier.
 
