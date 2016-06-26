@@ -7,7 +7,7 @@ $> ./jarvis.sh
 
 ![capture d ecran 2016-06-26 a 20 49 39](https://cloud.githubusercontent.com/assets/11017174/16364096/9108a5e0-3bdf-11e6-93e3-8a9bc20b2484.png)
 
-Jarvis offre des options de démarrage supplémentaire, visible avec `-h`
+Jarvis offre des options de démarrage supplémentaires, accessibles avec `-h`
 ```
 $> ./jarvis.sh -h
 
