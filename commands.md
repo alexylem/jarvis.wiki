@@ -1,17 +1,31 @@
-This is the place to define your own **custom commands**:
+Jarvis vous permet de créer **vos propre commandes**.
 
-```
-*TEST*==say "It works!"
-*HELLO*|*HI*==say "Hello $username"
-*WHAT TIME*==say "It is `date +%H:%M`"
-*TURN ON*KITCHEN*==echo "pl a1 on" | nc localhost 1099 && say "Done"
+Pour ce faire, sélectionner `Commands` dans le menu principal pour ouvrir le fichier des commandes.
+Voici à quoi il ressemble:
+```bash
+*JARVIS*==bypass=true; say "Oui?" # commande système pour détecter le mot clé et passer en mode conversation
+ANNULE*|TERMINE*==bypass=false; say "Ok"
+*MERCI*==say "De rien"
+*AIDE*==cat jarvis-commands
+*BONJOUR*|*SALUT*==say "Bonjour $username" # utiliser | pour avec plusieurs alternatives
+*AU REVOIR*|*BYE*==say "Au revoir $username"; exit # pour quitter Jarvis
+*REPETE (*) ET (*)==say "(1) (2)" # utiliser (*) pour capturer du texte et le réutiliser avec (1)
+*QUELLE HEURE*==say "il est `date +%H:%M`"
+*QUEL JOUR*==say "nous sommes le `date +"%A %d %h %Y"`"
+*SENS*VIE*==say "42"
+*METEO*==say "je regarde" && say "`wget -q -O- \"www.accuweather.com/fr/fr/grasse/136438/weather-forecast/136438\" | awk -F\\' '/acm_RecentLocationsCarousel\.push/{print \$14\" avec une température de \"\$10\" degrés\" }'| head -1`" # pour Grasse, adapter au besoin
+*TURN ON*KITCHEN*==echo "pl a1 on" | nc localhost 1099 && say "Done" # example avec mochad
+*==say "Je ne comprends pas: $order" # commande système lorsqu'aucune commande n'est reconnue
 ...
 ```
-> Discover home automation with X10 & mochad on Raspberry Pi [here](http://www.domotiquefacile.fr/tous-les-tutoriaux/installation-x10-sur-un-raspberry-pi)
+> Initiez-vous à la domotique avec X10 & mochad sur Raspberry Pi [ici](http://www.domotiquefacile.fr/tous-les-tutoriaux/installation-x10-sur-un-raspberry-pi)
 
-What is before `==` is the voice pattern to match, use `*` for any word and `|` for alternatives
+Avant le `==` se trouve une expression de l'ordre à reconnaitre:
+- Utiliser `*` pour représenter n'importe quel mot
+- Utiliser `|` pour créer des alternatives
+- Utiliser `(*)` pour capturer du texte et le réutiliser avec (1) dans la partie commande
 
-What is after `==` is the bash command to execute, you can also use the following variables and functions:
-  - say "I'm going to speak this out loud"
-  - `$trigger`: JARVIS's nickname as defined in `jarvis-config.sh`  
-  - `$username`: your username as defined in `jarvis-config.sh`
+Après le `==` se trouve la commande bash à exécuter, vous pouvez aussi utiliser les variables et fonctions suivantes:
+- say "Je vais dire ceci à voix haute"
+- `$trigger`: le nom de `JARVIS` tel que défini dans Settings > General > Magic Word
+- `$username`: votre nom tel que défini dans Settings > General > Username
