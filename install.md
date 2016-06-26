@@ -1,7 +1,7 @@
 # Installation
 
 1. Vérifier que les [pré-requis](prerequisites) sont satisfaits
-2. Ouvrez un terminal ou connectez-vous en SSH, puis exécutez les commandes suivants:
+2. Ouvrez un terminal ou connectez-vous en SSH, puis exécutez les commandes suivantes:
 ```
 git clone https://github.com/alexylem/jarvis.git
 cd jarvis/
