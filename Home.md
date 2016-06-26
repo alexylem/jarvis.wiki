@@ -1,4 +1,6 @@
-Jarvis.sh est un assistant vocal ultra-léger et multi-langue.
+# Bienvenue!
+
+**Jarvis** est un assistant vocal ultra-léger et multi-langue.
 
 Imaginé pour la domotique, il peut tourner sur des [systèmes peu gourmands](prerequisites) en énergie (ex: Raspberry Pi)
 
@@ -16,8 +18,8 @@ $> ./jarvis.sh
 
 ![capture d ecran 2016-06-26 a 20 49 39](https://cloud.githubusercontent.com/assets/11017174/16364096/9108a5e0-3bdf-11e6-93e3-8a9bc20b2484.png)
 
-Voici un exemple commenté de ce qui s'affiche avec une utilisation normale.  
-Ce qui est dicté par vous et prononcé par Jarvis sont retranscris dans la console:
+Voici un exemple commenté de ce qui s'affiche avec une utilisation normale:  
+(Ce qui est dicté par vous et prononcé par Jarvis sont retranscris dans la console)
 
 ```bash
 JARVIS: Bonjour Alex # phrase de bienvenue (configurable)
