@@ -19,4 +19,23 @@
 
 ## Logiciels utilisés
 
-(todo)
+Jarvis Core
+- bash, awk, git, iconv, nano, osascript, perl, sed, sox, wget, alsamixer, aplay, arecord, mpg123, whiptail
+
+Reconnaissance vocale
+- Google Speech API
+- PocketSphinx
+  - http://www.speech.cs.cmu.edu, bison, libasound2-dev, python-dev, swig,sphinxbase, pocketsphinx
+- Snowboy
+  - python-pyaudio, python3-pyaudio, libatlas-base-dev, portaudio, pip, pyaudio, snowboy
+- Wit
+
+Synthèse vocale
+- Google translate
+- eSpeak
+  - espeak
+- VOX Pico
+  - libttspico-utils
+- SOX Say
+  - say
+
