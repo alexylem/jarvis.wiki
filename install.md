@@ -1,0 +1,17 @@
+# Installation
+
+1. Vérifier que les [pré-requis](prerequisites) sont satisfaits
+2. Ouvrez un terminal ou connectez-vous en SSH, puis exécutez les commandes suivants:
+```
+git clone https://github.com/alexylem/jarvis.git
+cd jarvis/
+./jarvis.sh
+```
+Suivez les étapes d'installation:
+- Vérification des dépendances techniques
+- Configuration générale
+- Choix des moteurs de reconnaissance et synthèse vocale
+- Installation automatique des moteurs choisis
+- Détection et test des enceintes et du micro
+
+Etape suivante: [Utilisation](usage)
