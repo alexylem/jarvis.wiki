@@ -1,5 +1,7 @@
 # Support
 
+> 💡 Astuce: **utilisez la recherche** sur le `Repository` tout en haut de la page
+
 ## Une question?
 
 1. La majorité des questions sont adressées dans ce wiki. Merci de d'abord le lire 😄 
