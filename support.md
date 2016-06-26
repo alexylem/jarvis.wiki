@@ -26,3 +26,9 @@
 * [Marquez le Repo comme favori](https://github.com/alexylem/jarvis) on GitHub - Voir [les Stargazes](https://github.com/alexylem/jarvis/stargazers)
 * Aidez-moi à [répondre aux questions](https://disqus.com/home/discussion/coinche/jarvis/) sur le fil de discussion
 * 🍺  [Payer moi une bière](https://www.paypal.com/fr/webapps/mpp/send-money-online) (alexandre point mely arobase gmail point com)
+
+## Me contacter
+
+Vous pouvez me contacter (article presse, demande collaboration) par mail.  
+**Attention** je ne répondrai à aucune demande de support (voir sections précédentes).  
+✉ alexandre point mely arobase gmail point com
