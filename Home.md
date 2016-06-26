@@ -31,3 +31,6 @@ JARVIS: Waiting to hear 'JARVIS' # fin du mode conversation, le mot magique doit
 > Jarvis est extrêmement personnalisable: son nom, comment il réagit et ce qu'il sait faire.
 
 Etape suivante: [Pré-requis](prerequisites)
+
+💬  Ajouter un commentaire, poser une question: le **fil de discussion** est maintenant ici:
+https://disqus.com/home/discussion/coinche/jarvis/
