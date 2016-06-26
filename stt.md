@@ -1,6 +1,6 @@
 # Speech-To-Text Engines
 
-Un moteur Speech-To-Text permets de transcrire un flux sonore en texte.
+Un moteur Speech-To-Text permet de transcrire un flux sonore en texte.
 
 ## Comparatif
 
