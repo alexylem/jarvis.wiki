@@ -11,21 +11,22 @@ Jarvis nécessite les éléments suivant pour être installé et fonctionner cor
 
 ## Matériel
 
-### Enceintes (recommandé)
+### Enceintes
 
 Sur Raspberry Pi vous pouvez brancher des enceintes auto-alimentées sur les ports Jack, USB ou HDMI.
 
 > Vous pouvez quand même utiliser Jarvis sans enceintes (en mode Muet)
 
-### Microphone (recommandé)
+### Microphone
 
 Sur Raspberry Pi vous devez utiliser un Microphone USB ou un Webcam USB avec micro intégré. La plupart des Micro USB fonctionnent sans problème. Il n'est pas possible pour le moment d'utiliser un micro bluetooth.
 
-| Modèle                                          | Prix       | Commentaire                            |
-|-------------------------------------------------|------------|----------------------------------------|
-| [PS Eye](http://www.amazon.fr/dp/B000W3YQ1Y)    | ~10 euros  | recommandé car avec réduction de bruit |
-| [Trixes](http://www.amazon.fr/dp/B007RMPV62)    | ~10 euros  |                                        |
-| [Blue Yeti](http://www.amazon.fr/dp/B002VA464S) | ~150 euros | nécessite HUB USB alimenté             |
+| Modèle                                          | Prix       | Testé | Commentaire                          |
+|-------------------------------------------------|------------|-------|--------------------------------------|
+| [PS Eye](http://www.amazon.fr/dp/B000W3YQ1Y)    | ~10 euros  | ❓  | recommandé car avec réduction de bruit |
+| [Trixes](http://www.amazon.fr/dp/B007RMPV62)    | ~10 euros  | ❓  |                                        |
+| [Blue Yeti](http://www.amazon.fr/dp/B002VA464S) | ~150 euros | ✅  |nécessite HUB USB alimenté              |
+| Microsoft Kinect                                |            | 🚫  |does not work with Raspberry Pi         |
 
 > Vous pouvez quand même utiliser Jarvis sans micro (en mode Clavier)
 
