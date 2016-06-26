@@ -8,16 +8,20 @@ Très facile à utiliser, il vous laisse le choix du moteur de [reconnaissance](
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/27E_BK1rUKI/0.jpg)](https://www.youtube.com/watch?v=27E_BK1rUKI)
 
-Exemple d'utilisation (la dictée est vocale) et affichage dans la console:			
+Lancer Jarvis
+			
 ```bash
 $> ./jarvis.sh
 ```
 
 ![capture d ecran 2016-06-26 a 20 49 39](https://cloud.githubusercontent.com/assets/11017174/16364096/9108a5e0-3bdf-11e6-93e3-8a9bc20b2484.png)
 
-```
-JARVIS: Bonjour Alex # phrase de bienvenue configurable
-JARVIS: Waiting to hear 'JARVIS' # écoute permanente, le mot magique est JARVIS
+Voici un exemple de ce qui s'affiche dans la console avec une utilisation normale.  
+Ce qui est dicté par vous et prononcé par Jarvis sont retranscris.
+
+```bash
+JARVIS: Bonjour Alex # phrase de bienvenue (configurable)
+JARVIS: Waiting to hear 'JARVIS' # écoute permanente, le mot magique est JARVIS (configurable)
 Alex: @--@@--BlahBlah-- # bruits de fond et discussions ignorés
 Alex: Hé Jarvis? # le mot magique a été entendu
 JARVIS: Oui? # réponse configurable, on entre en mode conversation
@@ -29,9 +33,11 @@ Alex: # 10 secs s'écoulent sans nouvel ordre
 JARVIS: Waiting to hear 'JARVIS' # fin du mode conversation, le mot magique doit être à nouveau entendu
 ```
 
-> Jarvis est extrêmement personnalisable: son nom, comment il réagit et ce qu'il sait faire.
+Jarvis est **extrêmement personnalisable**: son nom, [ce qu'il comprends et exécute](commands) mais aussi [ce sur quoi il vous notifie spontanément](events).
 
-Etape suivante: [Pré-requis](prerequisites)
+> Alors, prêt à essayer Jarvis? c'est parti!
+
+Première étape: [Pré-requis](prerequisites)
 
 💬  Ajouter un commentaire, poser une question: le **fil de discussion** est maintenant ici:
 https://disqus.com/home/discussion/coinche/jarvis/
