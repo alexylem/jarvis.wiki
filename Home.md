@@ -40,10 +40,11 @@ JARVIS: Waiting to hear 'JARVIS' # le mot magique doit être à nouveau entendu
 Jarvis est **extrêmement personnalisable**: son nom, [ce qu'il comprend et exécute](commands) mais aussi [ce sur quoi il vous notifie spontanément](events), ex:
 
 ```bash
-07:00 - "Il est l'heure de se réveiller. Bonne journée!"
+07:00 - "Il est l'heure de se réveiller"
 07:05 - "Alex, vous avez 2 emails non lus"
 07:30 - "Prévisions météo pour aujourd'hui: ensoleillé avec une température de 25 degrés"
 08:00 - "Il est 8 heures"
+09:00 - "Démarrage de la pompe de la piscine"
 ```
 
 > Alors, prêt à essayer Jarvis? c'est parti! 😄 
