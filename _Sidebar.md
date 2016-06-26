@@ -1,6 +1,6 @@
 # Menu
 
-* [Page d'acceuil](https://github.com/alexylem/jarvis/wiki)
+* [Accueil](https://github.com/alexylem/jarvis/wiki)
 * [Pré-requis](prerequisites)
 * [Installation](install)
 * [Utilisation](usage)
