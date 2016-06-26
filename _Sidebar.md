@@ -9,5 +9,5 @@
 * [Commandes](commands)
 * [Évènements déclencheurs](events)
 * [Support](support)
-* [Remerciement](credits)
+* [Remerciements](credits)
 * :speech_balloon: <a href="https://disqus.com/home/discussion/coinche/jarvis/" target="_blank">Discussion</a>
