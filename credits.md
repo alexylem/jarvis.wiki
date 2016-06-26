@@ -11,7 +11,7 @@
 
 ## Merci aux contributeurs
 
-(todo)
+[Esteban](https://github.com/physicien), [Patrick](https://github.com/patrick95470)
 
 ## Merci aux stargazers
 
