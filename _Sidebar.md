@@ -2,7 +2,7 @@
 * [Pré-requis](prerequisites)
 * [Installation](install)
 * [Utilisation](usage)
-* [Reconnaissance vocale](sst)
+* [Reconnaissance vocale](stt)
 * [Synthèse vocale](tts)
 * [Support](support)
 * [Remerciement](credits)
