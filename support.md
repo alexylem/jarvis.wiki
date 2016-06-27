@@ -13,6 +13,7 @@
 1. Vérifier d'abord que votre version de Jarvis est à jour
 2. Ensuite, rechercher dans les [Problèmes connus](https://github.com/alexylem/jarvis/issues?utf8=%E2%9C%93&q=label%3Abug%20)
 3. Enfin, créer [un nouveau ticket](https://github.com/alexylem/jarvis/issues/new)
+  - Y joindre si possible une copie de la console avec Jarvis lancé en mode `troubleshooting` (ou autre copie de l'écran affichant l'erreur rencontrée).
 
 > Ne pas me contacter directement par email (sauf à mon initiative) merci 👍 
 
