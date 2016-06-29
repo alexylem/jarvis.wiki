@@ -56,4 +56,4 @@ Jarvis est **extrêmement personnalisable**: son nom, [ce qu'il comprend et exé
 Première étape: [Pré-requis](prerequisites)
 
 💬  Ajouter un commentaire, poser une question: le **fil de discussion** est maintenant ici:
-https://disqus.com/home/discussion/coinche/jarvis/
+http://alexylem.github.io/jarvis/disqus.html
