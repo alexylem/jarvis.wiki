@@ -2,6 +2,8 @@
 
 **Jarvis** est un assistant vocal ultra-léger et multi-langue.
 
+> Une question? un problème? [cliquez ici](support)
+
 Imaginé pour la domotique, il peut tourner sur des [systèmes peu gourmands](prerequisites) en énergie (ex: Raspberry Pi)
 
 Très facile à utiliser, il vous laisse le choix du moteur de [reconnaissance](stt) et de [synthèse vocale](tts) et les installe pour vous.
