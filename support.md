@@ -6,7 +6,7 @@
 
 1. La majorité des questions adressée dans ce wiki. Merci de d'abord le lire 😄 
 2. Ensuite, vérifier les [Question fréquemment posées](faq)
-2. Enfin, poser une question dans le [fil de discussion](https://disqus.com/home/discussion/coinche/jarvis/)
+2. Enfin, poser une question dans le [fil de discussion](http://alexylem.github.io/jarvis/disqus.html)
 
 ## Un problème avec Jarvis?
 
