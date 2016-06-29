@@ -1,6 +1,6 @@
 # Remerciements
 
-## Merci au donateurs
+## Merci aux donateurs
 
 | Donateur             | Donation     |
 |----------------------|--------------|
