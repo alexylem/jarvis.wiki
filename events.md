@@ -4,6 +4,8 @@ Les `Events` vous permettent d'indiquer à Jarvis ce qu'il doit surveiller et co
 
 Vous pouvez définir des évènements en sélectionnant `Events` depuis le menu principal.
 
+Jarvis utilise `crontab` pour planifier la surveillance et les notifications. [Cliquez ici](https://doc.ubuntu-fr.org/cron) pour en savoir plus sur les tâches Cron.
+
 ```bash
 # Jarvis Events
 # Add your events according to format at bottom
