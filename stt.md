@@ -1,4 +1,4 @@
-# Speech-To-Text Engines
+# Reconnaissance vocale
 
 Un moteur Speech-To-Text permet de transcrire un flux sonore en texte.
 
@@ -17,7 +17,7 @@ Voici un tableau comparatif des STT ainsi que leur utilisation recommandée:
 | Réactivité    | 😄 Très rapide  | 😐 Bonne       | 😐 Bonne          | 😄 Bonne        |
 | Pour Mot-clé  | ✔               | ✔             |                   |                 |
 | Pour Commandes|                 |               | ✔                 | ✔               |
-| Notre Choix   | 👍 Mot clé      |               | 👍 Commandes       |                 |
+|**Notre Choix**| 👍 **Mot clé**  |               | 👍 **Commandes**   |                 |
 
 ## Sélectionner dans Jarvis
 
