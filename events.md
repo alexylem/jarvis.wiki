@@ -1,8 +1,8 @@
 # Évènements déclencheurs
 
-Les `Events` vous permettent d'indiquer à Jarvis ce qu'il doit surveiller et comment vous informer spontanément d'information ou d'évènements particulier.
+Les `Events` vous permettent d'indiquer à Jarvis ce qu'il doit surveiller et comment vous informer spontanément d'informations ou d'évènements particuliers.
 
-Vous définir des évènements en sélectionnant `Events` depuis le menu principal.
+Vous pouvez définir des évènements en sélectionnant `Events` depuis le menu principal.
 
 ```bash
 # Jarvis Events
