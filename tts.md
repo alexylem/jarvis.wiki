@@ -21,3 +21,5 @@ Voici un tableau comparatif des TTS ainsi que notre recommandation:
 
 La sélection du moteur de synthèse vocale se fait dans:  
 - Settings > Speech synthesis > Speech engine
+
+Voir aussi: [Reconnaissace vocale](stt)
