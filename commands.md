@@ -25,7 +25,7 @@ Avant le `==` se trouve une expression de l'ordre à reconnaitre:
 - Utiliser `|` pour créer des alternatives
 - Utiliser `(*)` pour capturer du texte et le réutiliser avec (1) dans la partie commande
 
-Après le `==` se trouve la commande `bash` à exécuter, vous pouvez aussi utiliser les variables et fonctions suivantes:
+Après le `==` se trouve la commande `shell` à exécuter, vous pouvez aussi utiliser les variables et fonctions suivantes:
 - say "Je vais dire ceci à voix haute"
 - `$trigger`: le nom de `JARVIS` tel que défini dans Settings > General > Magic Word
 - `$username`: votre nom tel que défini dans Settings > General > Username
