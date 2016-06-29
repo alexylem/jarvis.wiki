@@ -26,6 +26,7 @@
 
 *Jarvis* est conçu avec ❤ sur mon temps perso, votre aide est plus que bienvenue:
 
+* [Abonnez-vous](https://www.youtube.com/user/DomotiqueFacile?sub_confirmation=1) à ma chaîne Youtube pour être notifié des nouvelles vidéos de Jarvis
 * Partagez [mes videos de Jarvis](https://www.youtube.com/watch?v=27E_BK1rUKI&list=PLrwMjL8c6LcrQvVeE0hCUar4R5RUw4B2r) avec vos amis
 * Parlez-en autour de vous
 * [Marquez le Repo comme favori](https://github.com/alexylem/jarvis) sur GitHub - Voir [les Stargazers](https://github.com/alexylem/jarvis/stargazers)
