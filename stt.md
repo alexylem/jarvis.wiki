@@ -1,6 +1,6 @@
 # Reconnaissance vocale
 
-Un moteur Speech-To-Text permet de transcrire un flux sonore en texte.
+Un moteur Speech-To-Text (STT) permet de transcrire un flux sonore en texte.
 
 ## Comparatif
 
