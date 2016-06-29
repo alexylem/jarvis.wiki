@@ -24,3 +24,5 @@ Voici un tableau comparatif des STT ainsi que leur utilisation recommandée:
 La sélection du moteur de reconnaissance vocale se fait dans:  
 - Settings > Voice recognition> Recognition of magic word   
 - Settings > Voice recognition > Recognition of magic commands
+
+Voir aussi: [Synthèse vocale](tts)
