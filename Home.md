@@ -1,6 +1,6 @@
 # Bienvenue!
 
-**Jarvis** est un assistant vocal ultra-léger et multi-langue.
+**Jarvis** est un assistant vocal ultra-léger et multilingue.
 
 > Une question? un problème? [cliquez ici](support)
 
