@@ -1,0 +1,23 @@
+# Synthèse vocale
+
+Un moteur Text-To-Speech (TSS) permet de prononcer un texte grâce à une voix de synthèse.
+
+## Comparatif
+
+Jarvis propose un certain nombre de TTS pour la synthèse vocale et ainsi faire parler JARVIS (ex: *Vous avez des emails non lus*).
+Voici un tableau comparatif des TTS ainsi que notre recommandation:
+
+|               | SVOX Pico       | Google        | eSpeak            | OSX Say         |
+|---------------|-----------------|---------------|-------------------|-----------------|
+| Utilisation   | 😄 Illimitée    | 😄 Illimitée   | 😄 Illimitée      | 😄 Illimitée    |
+| Vie privée    | 😄 Hors Ligne   | 😞 En ligne    | 😄 Hors Ligne     | 😄 Hors Ligne   |
+| Langues       | 😄 Multilingue  | 😄 Multilingue | 😄 Multilingue    | 😄 Multilingue  |
+| Latence       | 😄 Rapide       | 😞 Moyenne     | 😄 Rapide         | 😄 Rapide       |
+| Fluidité      | 😄 Excellente   | 😐 Bonne       | 😞 Moyenne        | 😄 Excellente   |
+| Clarté        | 😐 Bonne        | 😐 Bonne       | 😐 Bonne          | 😄 Bonne        |
+|**Notre Choix**| 👍 **Sur Linux**|                |                  | 👍 **Sur Mac**   |
+
+## Sélectionner dans Jarvis
+
+La sélection du moteur de synthèse vocale se fait dans:  
+- Settings > Speech synthesis > Speech engine
