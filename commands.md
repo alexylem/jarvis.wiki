@@ -29,3 +29,5 @@ Après le `==` se trouve la commande `shell` à exécuter, vous pouvez aussi uti
 - say "Je vais dire ceci à voix haute"
 - `$trigger`: le nom de `JARVIS` tel que défini dans Settings > General > Magic Word
 - `$username`: votre nom tel que défini dans Settings > General > Username
+
+Voir aussi: [Évènements déclencheurs](events)
