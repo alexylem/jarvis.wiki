@@ -23,7 +23,7 @@ ANNULE*|TERMINE*==bypass=false; say "Ok"
 Avant le `==` se trouve une expression de l'ordre à reconnaitre:
 - Utiliser `*` pour représenter n'importe quel mot
 - Utiliser `|` pour créer des alternatives
-- Utiliser `(*)` pour capturer du texte et le réutiliser avec (1) dans la partie commande
+- Utiliser `(*)` pour capturer du texte et le réutiliser avec `(1)` dans la partie commande
 
 Après le `==` se trouve la commande `shell` à exécuter, vous pouvez aussi utiliser les variables et fonctions suivantes:
 - say "Je vais dire ceci à voix haute"
