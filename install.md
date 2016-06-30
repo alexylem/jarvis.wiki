@@ -11,7 +11,7 @@ git clone https://github.com/alexylem/jarvis.git
 cd jarvis/
 ./jarvis.sh
 ```
-Suivez les étapes d'installation:
+Laissez-vous guider à travers les différentes étapes dont:
 - Vérification des dépendances techniques
 - Configuration générale
 - Choix des moteurs de [reconnaissance vocale](stt) et de [synthèse vocale](tts)
