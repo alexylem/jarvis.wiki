@@ -27,8 +27,9 @@ Avant le `==` se trouve une expression de l'ordre à reconnaitre:
   - Vous pouvez capturer plusieurs groupes et y faire référence avec `(1)`, `(2)`, `(3)`...
 
 Après le `==` se trouve la commande `shell` à exécuter, vous pouvez aussi utiliser les variables et fonctions suivantes:
-- say "Je vais dire ceci à voix haute"
+- `say` "Je vais dire ceci à voix haute"
 - `$trigger`: le nom de `JARVIS` tel que défini dans Settings > General > Magic Word
 - `$username`: votre nom tel que défini dans Settings > General > Username
+- `$order`: l'ordre qui a été reconnu (ex: pour l'envoyer à un moteur de commandes externe)
 
 Voir aussi: [Évènements déclencheurs](events)
