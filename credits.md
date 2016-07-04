@@ -26,7 +26,7 @@ Reconnaissance vocale
 - Google Speech API
 - PocketSphinx
   - `http://www.speech.cs.cmu.edu, bison, libasound2-dev, python-dev, swig,sphinxbase, pocketsphinx`
-- Snowboy
+- [Snowboy](https://github.com/kitt-ai/snowboy)
   - `python-pyaudio, python3-pyaudio, libatlas-base-dev, portaudio, pip, pyaudio, snowboy`
 - Wit
 
