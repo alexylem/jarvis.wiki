@@ -20,7 +20,7 @@
 ## Logiciels utilisés
 
 Jarvis Core
-- `bash, awk, git, iconv, nano, osascript, perl, sed, sox, wget, alsamixer, aplay, arecord, mpg123, whiptail`
+- `bash, awk, git, iconv, nano, osascript, perl, sed, sox, wget, alsamixer, aplay, arecord, mpg123, whiptail`, [timeout.sh](http://www.pixelbeat.org/)
 
 Reconnaissance vocale
 - Google Speech API
