@@ -19,6 +19,8 @@ Voici un tableau comparatif des STT ainsi que leur utilisation recommandée:
 | Pour Commandes|                 |               | ✔                 | ✔               |
 |**Notre Choix**| 👍 **Mot clé**  |               | 👍 **Commandes**   |                 |
 
+>Procédure pour [enregistrer votre propre hotword](snowboy) avec Snowboy
+
 ## Sélectionner dans Jarvis
 
 La sélection du moteur de reconnaissance vocale se fait dans:  
