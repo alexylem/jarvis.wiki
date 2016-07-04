@@ -1,26 +1,27 @@
 # Questions fréquentes
 
-* Does it work on Raspberry Pi 3?
-> It suppports Mac as well as all versions of the Raspberry Pi (1, 2 and 3)
-* What mic or speakers should I use?
-> USB mic or webcam with built-in mic (I use the Blue Yeti)  
-> USB or jack-plugged speakers
+* Fonctionne-t-il sur Raspberry Pi 3?
+> [Oui](prerequisites)
+
+* Quel micro ou enceintes dois-je utilise?
+> [Voir ici](prerequisites)
+
 * Google Chromium Speech API now closed?
 > Jarvis still works with existing Chromium Speech API keys if you have already one  
 > Google Cloud Speech API is in preview phase, once live will be used by Jarvis
-* Is it possible to perform an http GET request with Jarvis?
-> Yes `*DO*THAT*==wget -qO /dev/null "http://you_http_request" & say "Done"`
-* What is the meaning of - ? and # characters that are displayed when I speak?
-> `-` the recorded sound was too short (when waiting to hear "JARVIS")  
-> `#` the recorded sound was too long (when waiting to hear "JARVIS")  
-> `?` the recoded sound couldn't be transcribed to valid text
+
+* Est-il possible de faire une request `http GET` avec Jarvis?
+> Oui `*DO*THAT*==wget -qO /dev/null "http://you_http_request" & say "Done"`
+
+* Que veulent dire les caractères `-` `?` `.` et `#` qui s'affichent quand je parle?
+> `-` le son détecté était trop court (si en attente d'entendre "JARVIS")  
+`#` le son détecté est trop long pour un mot clé ou une commande  
+`.` pas de son entendu lors de l'écoute d'une commande (timeout)  
+`?` le son enregistré n'a pas pu être transcrit en texte valide (clé Google manquante?)
+
 * `rec FAIL formats: can't open input hw:1,0: snd_pcm_hw_params error: Input/output error`
-> Your USB mic has gone in error, quit jarvis & re-plug it or reset the USB port:  
-```
-pkill jarvis.sh # exit jarvis
-lsusb # identify Bus XXX Device YYY of your mic
-sudo ./usbreset /dev/bus/usb/XXX/YYY # with XXX and YYY from above
-```
+> https://github.com/alexylem/jarvis/issues/12
+
 * `FATAL_ERROR: "continuous.c", line 153: Failed to calibrate voice activity detection`
 > You might be using the wrong `pocketsphinx` version installed with `apt-get`. You must compile the latest version:  
 > `sudo apt-get remove pocketshpinx; jarvis.sh -i` and accept to install `pocketsphinx`
