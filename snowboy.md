@@ -18,8 +18,8 @@ Voici la procédure à suivre:
 8. Cliquer sur le bouton **Run the test**
 9. Redites le mot clé à voix haute, il devrait être reconnu et vous indiquer **Test successful**
 10. Cliquer sur **Save and download**
-  * Vous devriez obtenir un fichier `<votre_mot_cle>.umdl` (assurez-vous bien qu'il est tout en minuscules)
-11. Placez ensuite le fichier `<votre_mot_cle>.umdl` dans `stt_engines/snowboy/ressources/`
+  * Vous devriez obtenir un fichier `<votre_mot_cle>.pmdl` (assurez-vous bien qu'il est tout en minuscules)
+11. Placez ensuite le fichier `<votre_mot_cle>.pmdl` dans `stt_engines/snowboy/ressources/`
 12. Relancer Jarvis et assurez-vous bien que:
   * `Settings / Voice recognition / Recognition of magic word` est à `snowboy`
   * `General / Magic word` est à `<votre_mot_cle>` (celui enregistré ci-dessus, tout en minuscules)
