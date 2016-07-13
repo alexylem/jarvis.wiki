@@ -37,7 +37,7 @@ Après le `==` se trouve la commande `shell` à exécuter, vous pouvez aussi uti
 Vous pouvez aussi donner plusieurs ordres en une fois comme par exemple éteindre la lumière et demander l'heure.  
 Il suffit de configurer votre séparateur de commandes dans:  
 Settings > General > Multi-command separator  
-Par défaut il est vide (désactivé), renseignez le par exemple avec `puis` ou `ensuite`. 
+Par défaut il est vide (désactivé), renseignez le par exemple avec `puis` ou `ensuite`.  
 Vous pourrez alors:
 ```
 Alex: allume la lumière puis quelle heure est-il
