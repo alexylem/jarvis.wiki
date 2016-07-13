@@ -26,3 +26,5 @@ $> ./jarvis.sh -h
     -n  directly start jarvis without menu
     -s  just say something and exit, ex: jarvis.sh -s "hello world"
 ```
+
+Etape suivante: [Commandes](commands)
