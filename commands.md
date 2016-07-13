@@ -32,4 +32,16 @@ Après le `==` se trouve la commande `shell` à exécuter, vous pouvez aussi uti
 - `$username`: votre nom tel que défini dans Settings > General > Username
 - `$order`: l'ordre qui a été reconnu (ex: pour l'envoyer à un moteur de commandes externe)
 
+### Donner plusieurs ordres en une fois
+
+Vous pouvez aussi donner plusieurs ordres en une fois comme par exemple éteindre la lumière et demander l'heure.  
+Il suffit de configurer votre séparateur de commandes dans:  
+Settings > General > Multi-command separator  
+Par défaut il est vide (désactivé), renseignez le par exemple avec `puis`.  
+Vous pourrez alors:
+```
+Alex: allume la lumière puis quelle heure est-il
+Jarvis: C'est fait
+Jarvis: Il est 21:54
+```
 Voir aussi: [Évènements déclencheurs](events)
