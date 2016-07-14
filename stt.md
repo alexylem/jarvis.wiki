@@ -12,11 +12,11 @@ Voici un tableau comparatif des STT ainsi que leur utilisation recommandée:
 | Utilisation   | 😄 Illimitée    | 😄 Illimitée   | 😞 50/jour        | ❓ Inconnu      |
 | Vie privée    | 😄 Hors Ligne   | 😄 Hors Ligne  | 😞 En ligne       | 😞 En ligne     |
 | Langues       | 😄 Votre voix   | 😞 Anglais     | 😄 Multi-langue   | 😄 Multi-langue |
-| Dictionnaire  | 😞 1 Mot        | 😐 Limité      | 😄 Complet        | 😄 Complet      |
+| Dictionnaire  | 😐 Personnel    | 😐 Limité      | 😄 Complet        | 😄 Complet      |
 | Précision     | 😄 Excellente   | 😐 Bonne       | 😄 Excellente     | 😄 Excellente   |
 | Réactivité    | 😄 Très rapide  | 😐 Bonne       | 😐 Bonne          | 😄 Bonne        |
 | Pour Mot-clé  | ✔               | ✔             |                   |                 |
-| Pour Commandes|                 |               | ✔                 | ✔               |
+| Pour Commandes| Voir [#15](../issues/15)|               | ✔                 | ✔               |
 |**Notre Choix**| 👍 **Mot clé**  |               | 👍 **Commandes**   |                 |
 
 >Procédure pour [enregistrer votre propre hotword](snowboy) avec Snowboy
