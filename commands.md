@@ -65,7 +65,7 @@ jarvis: j'en suis navré, dois-je te laisser tranquille?
 Alex: non
 jarvis: Ok je reste
 ```
-Cela peut s'avérer utile dans certains cas de diction:
+Cela peut s'avérer utile pour certaines commandes complexes:
 ```
 AJOUTE A LA LISTE DE COURSE*==say "que dois-je ajouter à la liste de courses?"
 >(*)==./add_to_list "(1)" && say "Ok"
@@ -75,6 +75,15 @@ Ce qui donnera:
 Alex: Ajoute à la liste de courses
 Jarvis: que dois-je ajouter à la liste de courses?
 Alex: Du pain
+Jarvis: Ok
+```
+Quoi-que vous pourriez aussi le faire en une seule commande:
+```
+AJOUTE (*) A LA LISTE DE COURSE*==./add_to_list "(1)" && say "Ok"
+```
+Ce qui donnera:
+```
+Alex: Ajoute du pain à la liste de courses
 Jarvis: Ok
 ```
 Voir aussi: [Évènements déclencheurs](events)
