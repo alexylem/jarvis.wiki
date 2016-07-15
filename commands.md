@@ -44,4 +44,37 @@ Alex: allume la lumière puis quelle heure est-il
 Jarvis: C'est fait
 Jarvis: Il est 21:54
 ```
+
+### Commandes imbriquées
+
+Jarvis peut répondre à une ordre par une succession de questions, afin de construire et d'exécuter des commandes complexes.  
+Vous devez pour cela indenter les commandes avec le caractère `>` comme s'il s'agissant d'une discussion par email, par exemple:
+```
+*CA VA*==say "très bien et toi?"
+>*OUI*==say "ravi de l'entendre"
+>*NON*==say "j'en suis navré, dois-je te laisser tranquille?"
+>>*OUI*==say "Au revoir $username"; exit
+>>*NON*==say "Ok je reste"
+```
+Vous permettra la discussion suivante:
+```
+Alex: ca va
+jarvis: très bien et toi?
+Alex: non
+jarvis: j'en suis navré, dois-je te laisser tranquille?
+Alex: non
+jarvis: Ok je reste
+```
+Cela peut s'avérer utile dans certains cas de diction:
+```
+AJOUTE A LA LISTE DE COURSE*==say "que dois-je ajouter à la liste de courses?"
+>(*)==./add_to_list "(1)" && say "Ok"
+```
+Ce qui donnera:
+```
+Alex: Ajoute à la liste de courses
+Jarvis: que dois-je ajouter à la liste de courses?
+Alex: Du pain
+Jarvis: Ok
+```
 Voir aussi: [Évènements déclencheurs](events)
