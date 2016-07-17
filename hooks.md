@@ -5,7 +5,7 @@ Ils sont accessibles via le menu Settings.
 
 Voici quels sont les `hooks` qui seront disponible avec cette première version:
 
-![image](https://cloud.githubusercontent.com/assets/11017174/16900596/bd2f5714-4c28-11e6-8e26-8e0ae4e95bf1.png)
+![image](https://cloud.githubusercontent.com/assets/11017174/16901939/736a2202-4c51-11e6-8c62-08ec6cbeb463.png)
 
 * **Program startup** sera exécuté au lancement de jarvis
   * Valeur par défaut: *(vide)*
