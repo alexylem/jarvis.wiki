@@ -4,7 +4,7 @@ Pour exécuter Jarvis:
 ```
 $> ./jarvis.sh
 ```
-> Note: **Ne jamais** lancer Jarvis avec `sudo`
+> Note: **Ne jamais** lancer Jarvis avec `sudo` (les fichiers générés ne seraient plus accessibles à la prochaine utilisation)
 
 ![capture d ecran 2016-06-26 a 20 49 39](https://cloud.githubusercontent.com/assets/11017174/16364096/9108a5e0-3bdf-11e6-93e3-8a9bc20b2484.png)
 
