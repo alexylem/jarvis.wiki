@@ -37,6 +37,7 @@ Si vous le souhaitez vous pouvez amorcer la reconnaissance vocale depuis un bout
 
 ### Diode (optionnel)
 
-Si vous le souhaitez vous pouvez faire allumer une diode lorsque le mode écoute de commande est actif
+Si vous le souhaitez vous pouvez faire allumer une diode lorsque le mode écoute de commande est actif.  
+[Indiquer l'état de Jarvis via une diode](hooks)
 
 Etape suivante: [Installation](install)
