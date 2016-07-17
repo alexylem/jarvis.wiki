@@ -24,8 +24,17 @@ Voici quels sont les `hooks` qui seront disponible avec cette première version:
 * **Unknown order** sera exécuté si un ordre n'est pas reconnu
   * Valeur par défaut: `say "I do not understand: $order"`
 
-Voici alors comment il sera possible d'allumer la diode en fonction de l'état de Jarvis:
+### Utilisation
+
+Vous pouvez par exemple utiliser une diode pour indiquer l'état de Jarvis:
+* Diode éteinte: Jarvis n'est pas lancé (ou a planté)
+* Diode clignotante: Jarvis attend que le mot clé soit prononcé
+* Diode allumée: Jarvis est en écoute d'une commande
+
+Disons que vous avez un script `my_led.sh` qui vous permet de contrôler une diode en lui passant `off` `on` ou `blink` en paramètre.
+
+Il suffirait de configurer les `hooks` suivants:
 * program startup: `say "Hello $username"; my_led.sh blink`
-* program exit: `my_led.sh off`
 * entering command mode: `say "Yes?"; my_led.sh on`
 * exiting command mode: `say "Yes?"; my_led.sh blink`
+* program exit: `my_led.sh off`
