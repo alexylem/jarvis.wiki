@@ -8,6 +8,7 @@
 **[Synthèse vocale](tts)**  
 **[Commandes](commands)**  
 **[Évènements déclencheurs](events)**  
+**[Hooks](hooks)**  
 **[Question fréquentes](faq)**  
 **[Support](support)**  
 **[Remerciements](credits)**  
