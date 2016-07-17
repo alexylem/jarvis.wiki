@@ -33,7 +33,8 @@ Sur Raspberry Pi vous devez utiliser un Microphone USB ou un Webcam USB avec mic
 
 ### Bouton (optionnel)
 
-Si vous le souhaitez vous pouvez amorcer la reconnaissance vocale depuis un bouton physique
+Si vous le souhaitez vous pouvez amorcer la reconnaissance vocale depuis un bouton physique.  
+Il suffit de lancer Jarvis avec l'option `-l` lors de l'appui du bouton. En savoir plus sur [les options de démarrage](usage) de Jarvis.
 
 ### Diode (optionnel)
 
