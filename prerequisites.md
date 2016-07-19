@@ -7,7 +7,7 @@ Jarvis nécessite les éléments suivant pour être installé et fonctionner cor
 - ✅  Raspberry Pi (1/2/3) sur [Raspbian](https://www.raspberrypi.org/downloads/raspbian/) (Jessie Full de préférence)
 - ✅  Mac sur OSX
 - 🚫  Windows n'est pas supporté.
-  - Vous pouvez toujours simuler une Debian avec Virtual Box ou vous tournez vers une autre solution ex: [S.A.R.A.H.](http://blog.encausse.net/sarah/)
+  - Vous pouvez toujours simuler une [Debian](https://www.debian.org) avec [Virtual Box](https://www.virtualbox.org/wiki/Downloads) ou vous tournez vers une autre solution ex: [S.A.R.A.H.](http://blog.encausse.net/sarah/)
 
 ## Matériel
 
