@@ -21,6 +21,7 @@ $> ./jarvis.sh -h
     Main options are now accessible through the application menu
     
     -b  run in background (no menu, continues after terminal is closed)
+    -c  overrides conversation mode setting (true/false)
     -i  install (dependencies, pocketsphinx, setup)
     -h  display this help
     -l  directly listen for one command (ex: launch from physical button)
