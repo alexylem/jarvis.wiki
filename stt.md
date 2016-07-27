@@ -9,7 +9,7 @@ Voici un tableau comparatif des STT ainsi que leur utilisation recommandée:
 
 |               | SnowBoy         | PocketSphinx  | Bing Speech API | Google Speech API | Wit             |
 |---------------|-----------------|---------------|-----------------|-------------------|-----------------|
-| Utilisation   | 😄 Illimitée    | 😄 Illimitée   | 😞 50000/mois   | 😞 50/jour      | ❓ Inconnu      |
+| Utilisation   | 😄 Illimitée    | 😄 Illimitée   | 😐 50000/mois   | 😞 50/jour      | ❓ Inconnu      |
 | Vie privée    | 😄 Hors Ligne   | 😄 Hors Ligne  | 😞 En ligne     | 😞 En ligne     | 😞 En ligne     |
 | Langues       | 😄 Votre voix   | 😞 Anglais     | 😄 Multi-langue | 😄 Multi-langue | 😄 Multi-langue |
 | Dictionnaire  | 😐 Personnel    | 😐 Limité      | 😄 Complet      | 😄 Complet      | 😄 Complet      |
@@ -17,7 +17,7 @@ Voici un tableau comparatif des STT ainsi que leur utilisation recommandée:
 | Réactivité    | 😄 Très rapide  | 😐 Bonne       | 😐 Bonne        | 😐 Bonne        | 😄 Bonne        |
 | Pour Mot-clé  | ✔               | ✔             |                 |                 |                 |
 | Pour Commandes| Voir [#15](../issues/15)|       | ✔               | ✔               | ✔               |
-|**Notre Choix**| 👍 **Mot clé**  |               | 👍 **Commandes** | 👍 **Commandes**|                 |
+|**Notre Choix**| 👍 **Mot clé**  |               |                  | 👍 **Commandes**|                 |
 
 >Procédure pour [enregistrer votre propre hotword Snowboy](snowboy)  
 Procédure pour [obtenir les clés Bing Speech API](bing)
