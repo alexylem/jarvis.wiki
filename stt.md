@@ -19,8 +19,8 @@ Voici un tableau comparatif des STT ainsi que leur utilisation recommandée:
 | Pour Commandes| Voir [#15](../issues/15)|       | ✔               | ✔               | ✔               |
 |**Notre Choix**| 👍 **Mot clé**  |               | 👍 **Commandes** | 👍 **Commandes** |                 |
 
->Procédure pour [enregistrer votre propre hotword Snowboy](snowboy)
->Procédure pour [obtenir les clés Bing Speech API](bing)
+>Procédure pour [enregistrer votre propre hotword Snowboy](snowboy)  
+Procédure pour [obtenir les clés Bing Speech API](bing)
 
 ## Sélectionner dans Jarvis
 
