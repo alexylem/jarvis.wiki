@@ -7,19 +7,20 @@ Un moteur Speech-To-Text (STT) permet de transcrire un flux sonore en texte.
 Jarvis propose un certain nombre de STT pour la reconnaissance du mot clé (ex: *JARVIS*) et la reconnaissance des commandes (ex: *Allume le bar*).
 Voici un tableau comparatif des STT ainsi que leur utilisation recommandée:
 
-|               | SnowBoy         | PocketSphinx  | Google Speech API | Wit             |
-|---------------|-----------------|---------------|-------------------|-----------------|
-| Utilisation   | 😄 Illimitée    | 😄 Illimitée   | 😞 50/jour        | ❓ Inconnu      |
-| Vie privée    | 😄 Hors Ligne   | 😄 Hors Ligne  | 😞 En ligne       | 😞 En ligne     |
-| Langues       | 😄 Votre voix   | 😞 Anglais     | 😄 Multi-langue   | 😄 Multi-langue |
-| Dictionnaire  | 😐 Personnel    | 😐 Limité      | 😄 Complet        | 😄 Complet      |
-| Précision     | 😄 Excellente   | 😐 Bonne       | 😄 Excellente     | 😄 Excellente   |
-| Réactivité    | 😄 Très rapide  | 😐 Bonne       | 😐 Bonne          | 😄 Bonne        |
-| Pour Mot-clé  | ✔               | ✔             |                   |                 |
-| Pour Commandes| Voir [#15](../issues/15)|               | ✔                 | ✔               |
-|**Notre Choix**| 👍 **Mot clé**  |               | 👍 **Commandes**   |                 |
+|               | SnowBoy         | PocketSphinx  | Bing Speech API | Google Speech API | Wit             |
+|---------------|-----------------|---------------|-----------------|-------------------|-----------------|
+| Utilisation   | 😄 Illimitée    | 😄 Illimitée   | 😞 50000/mois   | 😞 50000/mois   | ❓ Inconnu      |
+| Vie privée    | 😄 Hors Ligne   | 😄 Hors Ligne  | 😞 En ligne     | 😞 En ligne     | 😞 En ligne     |
+| Langues       | 😄 Votre voix   | 😞 Anglais     | 😄 Multi-langue | 😄 Multi-langue | 😄 Multi-langue |
+| Dictionnaire  | 😐 Personnel    | 😐 Limité      | 😄 Complet      | 😄 Complet      | 😄 Complet      |
+| Précision     | 😄 Excellente   | 😐 Bonne       | 😄 Excellente   | 😄 Excellente   | 😄 Excellente   |
+| Réactivité    | 😄 Très rapide  | 😐 Bonne       | 😐 Bonne        | 😐 Bonne        | 😄 Bonne        |
+| Pour Mot-clé  | ✔               | ✔             |                 |                 |                 |
+| Pour Commandes| Voir [#15](../issues/15)|       | ✔               | ✔               | ✔               |
+|**Notre Choix**| 👍 **Mot clé**  |               | 👍 **Commandes** | 👍 **Commandes** |                 |
 
->Procédure pour [enregistrer votre propre hotword](snowboy) avec Snowboy
+>Procédure pour [enregistrer votre propre hotword Snowboy](snowboy)
+>Procédure pour [obtenir les clés Bing Speech API](bing)
 
 ## Sélectionner dans Jarvis
 
