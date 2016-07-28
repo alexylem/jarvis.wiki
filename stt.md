@@ -20,7 +20,7 @@ Voici un tableau comparatif des STT ainsi que leur utilisation recommandée:
 |**Notre Choix**| 👍 **Mot clé**  |               |*(en évaluation)*| 👍 **Commandes**|                 |
 
 >Procédure pour [enregistrer votre propre hotword Snowboy](snowboy)  
-Procédure pour [obtenir les clés Bing Speech API](bing)
+Procédure pour [obtenir votre clé Bing Speech API](bing)
 
 ## Sélectionner dans Jarvis
 
