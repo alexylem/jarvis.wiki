@@ -1,4 +1,4 @@
-# Obtenir Clés Bing Speech API
+# Obtenir Clé Bing Speech API
 
 1. Cliquez sur le lien suivant:   
 https://www.microsoft.com/cognitive-services/en-us/subscriptions
