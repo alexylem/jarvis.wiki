@@ -17,7 +17,7 @@ Voici un tableau comparatif des STT ainsi que leur utilisation recommandée:
 | Réactivité    | 😄 Très rapide  | 😐 Bonne       | 😐 Bonne        | 😐 Bonne        | 😄 Bonne        |
 | Pour Mot-clé  | ✔               | ✔             |                 |                 |                 |
 | Pour Commandes| Voir [#15](../issues/15)|       | ✔               | ✔               | ✔               |
-|**Notre Choix**| 👍 **Mot clé**  |               |*(en évaluation)*| 👍 **Commandes**|                 |
+|**Notre Choix**| 👍 **Mot clé**  |               |👍 **Commandes** |                  |                 |
 
 >Procédure pour [enregistrer votre propre hotword Snowboy](snowboy)  
 Procédure pour [obtenir votre clé Bing Speech API](bing)
