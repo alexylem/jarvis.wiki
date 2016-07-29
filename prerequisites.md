@@ -23,9 +23,10 @@ Sur Raspberry Pi vous devez utiliser un Microphone USB ou un Webcam USB avec mic
 
 | Modèle                                          | Prix       | Statut | Commentaire                        |
 |-------------------------------------------------|------------|--------|------------------------------------|
-| [PS Eye](http://www.amazon.fr/dp/B000W3YQ1Y)    | ~10 euros  | ✅ | recommandé car avec réduction de bruit |
+| [PS Eye](http://www.amazon.fr/dp/B000W3YQ1Y)    | ~10 euros  | ✅ | réduction de bruit                     |
 | [Trixes](http://www.amazon.fr/dp/B007RMPV62)    | ~10 euros  | ✅ |                                        |
 | Webcam logitech C270                            | ~30 euros  | ✅ |                                        |
+| [CM-1000USB](https://www.amazon.ca/dp/B008BS3CF8)| ~95 dollars | ✅  | réduction de bruit et d'écho        |
 | [Blue Yeti](http://www.amazon.fr/dp/B002VA464S) | ~150 euros | ⚠️ |nécessite HUB USB alimenté              |
 | Microsoft Kinect                                |            | 🚫 |does not work with Raspberry Pi         |
 
