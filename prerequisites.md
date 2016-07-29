@@ -21,14 +21,14 @@ Sur Raspberry Pi vous pouvez brancher des enceintes auto-alimentées sur les por
 
 Sur Raspberry Pi vous devez utiliser un Microphone USB ou un Webcam USB avec micro intégré. La plupart des Micro USB fonctionnent sans problème. Il n'est pas possible pour le moment d'utiliser un micro bluetooth.
 
-| Modèle                                          | Prix       | Statut | Commentaire                        |
-|-------------------------------------------------|------------|--------|------------------------------------|
-| [PS Eye](http://www.amazon.fr/dp/B000W3YQ1Y)    | ~10 euros  | ✅ | réduction de bruit                     |
-| [Trixes](http://www.amazon.fr/dp/B007RMPV62)    | ~10 euros  | ✅ |                                        |
-| Webcam logitech C270                            | ~30 euros  | ✅ |                                        |
-| [CM-1000USB](https://www.amazon.ca/dp/B008BS3CF8)| ~95 dollars | ✅  | réduction de bruit et d'écho        |
-| [Blue Yeti](http://www.amazon.fr/dp/B002VA464S) | ~150 euros | ⚠️ |nécessite HUB USB alimenté              |
-| Microsoft Kinect                                |            | 🚫 |does not work with Raspberry Pi         |
+| Modèle                                          | Prix        | Statut | Commentaire                        |
+|-------------------------------------------------|-------------|--------|------------------------------------|
+| [PS Eye](http://www.amazon.fr/dp/B000W3YQ1Y)    | ~10 euros   | ✅ | réduction de bruit                     |
+| [Trixes](http://www.amazon.fr/dp/B007RMPV62)    | ~10 euros   | ✅ |                                        |
+| Webcam logitech C270                            | ~30 euros   | ✅ |                                        |
+| [CM-1000USB](https://amzn.com/B008BS3CF8)       | ~70 dollars | ✅ | réduction de bruit et d'écho           |
+| [Blue Yeti](http://www.amazon.fr/dp/B002VA464S) | ~150 euros  | ⚠️ | nécessite HUB USB alimenté             |
+| Microsoft Kinect                                |             | 🚫 | does not work with Raspberry Pi        |
 
 > Vous pouvez quand même utiliser Jarvis sans micro (en mode Clavier)
 
