@@ -1,6 +1,6 @@
 # Enregistrement d'un Hotword
 
-> Vous pouvez aussi utiliser les modèles de mots-clés enregistrés par les autres internautes, à conditions qu'ils aient un nombre suffisant d'échantillons. Seul le mot-clé `snowboy` fourni avec l'installation de Jarvis est universel et peut-être utilisé dans enregistrement de votre voix au préalable.
+> Vous pouvez aussi utiliser les modèles de mots-clés enregistrés par les autres internautes, à conditions qu'ils aient un nombre suffisant d'échantillons. Seul le mot-clé `snowboy` fourni avec l'installation de Jarvis est universel et peut-être utilisé sans enregistrement de votre voix au préalable.
 
 Le [moteur de détection de hotword](stt) Snowboy vous permet d'enregistrer un mot magique à reconnaître avec votre propre voix.  
 Voici la procédure à suivre:
