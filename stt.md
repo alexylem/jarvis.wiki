@@ -16,7 +16,7 @@ Voici un tableau comparatif des STT ainsi que leur utilisation recommandée:
 | Précision     | 😄 Excellente   | 😐 Bonne       | 😄 Excellente   | 😄 Excellente   | 😄 Excellente   |
 | Réactivité    | 😄 Très rapide  | 😐 Bonne       | 😐 Bonne        | 😐 Bonne        | 😄 Bonne        |
 | Pour Mot-clé  | ✔               | ✔             |                 |                 |                 |
-| Pour Commandes| Voir [#15](../issues/15)|       | ✔               | ✔               | ✔               |
+| Pour Commandes| [Commmandes rapides](snowboy#commandes-rapides)| | ✔   | ✔          | ✔               |
 |**Notre Choix**| 👍 **Mot clé**  |               |👍 **Commandes** |                  |                 |
 
 >Procédure pour [enregistrer votre propre hotword Snowboy](snowboy)  
