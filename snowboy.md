@@ -23,3 +23,22 @@ Voici la procédure à suivre:
 12. Relancer Jarvis et assurez-vous bien que:
   * `Settings / Voice recognition / Recognition of magic word` est à `snowboy`
   * `General / Magic word` est à `<votre_mot_cle>` (celui enregistré ci-dessus, tout en minuscules)
+
+# Commandes rapides
+
+Vous pouvez utiliser snowboy pour créer des commandes rapides que vous pourrez déclencher sans avoir à prononcer le mot magique. Voici comment créer une commande rapide:
+
+1. Prenons par exemple la commande suivante définie dans Settings > Commands:  
+  `ALLUME*LE*BAR==echo pl a1 on | nc localhost 1099 && say "Voilà"`
+2. Suivez les étapes 1 à 11 de la section "Enregistrement d'un Hotword" ci-dessus avec le hotword "allume le bar"
+3. Vous vous retrouvez donc avec le fichier `allume le bar.pmdl` dans `stt_engines/snowboy/resources/`
+4. C'est fini, relancez Jarvis et prononcez "Allume le bar" au moment ou Jarvis est en écoute du mot clé:
+```shell
+$>./jarvis.sh
+Jarvis: Bonjour Alex
+Jarvis: Waiting to hear 'Jarvis'
+Alex: allume le bar # commande rapide reconnue (sans avoir eu besoin de prononcer "Jarvis")
+Jarvis: Voilà
+Alex: # jarvis est passé en mode conversation
+```
+>Note: Vous remarquerez qu'en prononçant une commande rapide, Jarvis passe en mode conversation. Vous pouvez donc prononcer d'autres commandes (normales) ou attendre le timeout pour repasser en mode attente du trigger.
