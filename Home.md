@@ -41,6 +41,8 @@ Alex: # 10 secs s'écoulent sans nouvel ordre
 JARVIS: Waiting to hear 'JARVIS' # le mot magique doit être à nouveau entendu
 ```
 
+>Vous pouvez désormais définir des commandes rapides reconnaissables hors ligne et sans avoir à prononcer le mot clé "Jarvis" (ou autre). [En savoir plus](https://github.com/alexylem/jarvis/wiki/snowboy#commandes-rapides).
+
 Jarvis est **extrêmement personnalisable**: son nom, [ce qu'il comprend et exécute](commands) mais aussi [ce sur quoi il vous notifie spontanément](events), ex:
 
 ```bash
