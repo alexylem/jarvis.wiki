@@ -28,7 +28,7 @@ Sur Raspberry Pi vous devez utiliser un Microphone USB ou un Webcam USB avec mic
 | Webcam logitech C270                            | ~30 euros   | ✅ |                                        |
 | [CM-1000USB](https://amzn.com/B008BS3CF8)       | ~70 dollars | ✅ | réduction de bruit et d'écho           |
 | [Blue Yeti](http://www.amazon.fr/dp/B002VA464S) | ~150 euros  | ⚠️ | nécessite HUB USB alimenté             |
-| Microsoft Kinect                                |             | 🚫 | ne marche pas sur Raspberry Pi         |
+| Microsoft Kinect                                |             | 🚫 | non recommandé - voir [#89](https://github.com/alexylem/jarvis/issues/89)         |
 
 > Vous pouvez quand même utiliser Jarvis sans micro (en mode Clavier)
 
