@@ -23,6 +23,9 @@ Voici quels sont les `hooks` qui seront disponible avec cette première version:
 ### Utilisation
 
 Vous pouvez par exemple utiliser une diode pour indiquer l'état de Jarvis:
+
+![image](https://cloud.githubusercontent.com/assets/11017174/17343215/daa95e30-58fc-11e6-9eef-51727c004457.png)
+
 * Diode éteinte: Jarvis n'est pas lancé (ou a planté)
 * Diode clignotante: Jarvis attend que le mot clé soit prononcé
 * Diode allumée: Jarvis est en écoute d'une commande
