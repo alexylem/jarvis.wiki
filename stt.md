@@ -9,7 +9,7 @@ Voici un tableau comparatif des STT ainsi que leur utilisation recommandée:
 
 |               | SnowBoy         | PocketSphinx  | Bing Speech API | Google Speech API | Wit             |
 |---------------|-----------------|---------------|-----------------|-------------------|-----------------|
-| Utilisation   | 😄 Illimitée    | 😄 Illimitée   | 😐 50000/mois   | 😞 50/jour      | ❓ Inconnu      |
+| Utilisation   | 😄 Illimitée    | 😄 Illimitée   | 😐 5000/mois    | 😞 50/jour      | ❓ Inconnu      |
 | Vie privée    | 😄 Hors Ligne   | 😄 Hors Ligne  | 😞 En ligne     | 😞 En ligne     | 😞 En ligne     |
 | Langues       | 😄 Votre voix   | 😞 Anglais     | 😄 Multi-langue | 😄 Multi-langue | 😄 Multi-langue |
 | Dictionnaire  | 😐 Personnel    | 😐 Limité      | 😄 Complet      | 😄 Complet      | 😄 Complet      |
