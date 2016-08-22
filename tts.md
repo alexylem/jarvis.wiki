@@ -22,4 +22,10 @@ Voici un tableau comparatif des TTS ainsi que notre recommandation:
 La sélection du moteur de synthèse vocale se fait dans:  
 - Settings > Speech synthesis > Speech engine
 
+Sur OSX, vous pouvez aussi choisir quelle voix utiliser parmi celles installées:
+
+![image](https://cloud.githubusercontent.com/assets/11017174/17862193/7fa0bcca-6894-11e6-9199-8b5d5a9450b3.png)
+
+![image](https://cloud.githubusercontent.com/assets/11017174/17862202/87669e8e-6894-11e6-99f1-42991dbc8233.png)
+
 Voir aussi: [Reconnaissace vocale](stt)
