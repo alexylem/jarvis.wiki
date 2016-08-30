@@ -6,12 +6,13 @@
 |----------------------|--------------|
 | Robin Blanchard      | 🍺 🍺         |
 | Alexandre Trimouille | 🍺 🍺         |
+| Cédric Devaux        | 🍺 🍺         |
 
 > 🍺 &nbsp;Vous aussi, si vous aimez Jarvis, [payer moi une bière](https://www.paypal.com/fr/webapps/mpp/send-money-online) (alexandre point mely arobase gmail point com)
 
 ## Merci aux contributeurs
 
-[Esteban](https://github.com/physicien), [Patrick](https://github.com/patrick95470), [Sebastien Cabot](https://github.com/sebascabot), [Smanar](https://github.com/Smanar)
+[Esteban](https://github.com/physicien), [Patrick](https://github.com/patrick95470), [Sebastien Cabot](https://github.com/sebascabot), [Smanar](https://github.com/Smanar), [Devauxa](https://github.com/devauxa)
 
 ## Merci aux stargazers
 
