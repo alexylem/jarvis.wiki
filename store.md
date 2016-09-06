@@ -1,4 +1,4 @@
-# Soumettre une commande sur le Store
+# Soumettre une commande
 
 1. [Cliquer ici](https://github.com/alexylem/jarvis/new/master/store) pour créer une nouvelle commande (nécessite un compte GitHub)
 2. Nommer le fichier avec le nom **anglais** de la commande préfixée par la langue dans laquelle elle doit être dictée:  
