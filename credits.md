@@ -25,6 +25,7 @@ Jarvis Core
 
 Reconnaissance vocale
 - Google Speech API
+- Bing Speech API
 - PocketSphinx
   - `http://www.speech.cs.cmu.edu, bison, libasound2-dev, python-dev, swig,sphinxbase, pocketsphinx`
 - [Snowboy](https://github.com/kitt-ai/snowboy)
