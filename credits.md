@@ -8,7 +8,7 @@
 | Alexandre Trimouille | 🍺 🍺         |
 | Cédric Devaux        | 🍺 🍺         |
 
-> 🍺 &nbsp;Vous aussi, si vous aimez Jarvis, [payer moi une bière](https://www.paypal.com/fr/webapps/mpp/send-money-online) (alexandre point mely arobase gmail point com)
+> 🍺 &nbsp;Vous aussi, si vous aimez Jarvis, [payez moi une bière](https://www.paypal.com/fr/webapps/mpp/send-money-online) (alexandre point mely arobase gmail point com)
 
 ## Merci aux contributeurs
 
