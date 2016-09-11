@@ -1,6 +1,6 @@
 # Soumettre une commande
 
-1. [Cliquer ici](https://github.com/alexylem/jarvis/new/master/store) pour créer une nouvelle commande (nécessite un compte GitHub)
+1. **[Cliquer ici](https://github.com/alexylem/jarvis/new/master/store)** pour créer une nouvelle commande (nécessite un compte GitHub)
 2. Nommer le fichier avec le nom **anglais** de la commande préfixée par la langue dans laquelle elle doit être dictée:  
 ![image](https://cloud.githubusercontent.com/assets/11017174/18286165/f161ecce-7471-11e6-9aaa-75ac0e288df4.png)
 3. Le contenu du fichier doit être structuré ainsi:
