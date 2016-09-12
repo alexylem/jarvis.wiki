@@ -7,7 +7,7 @@
 3. Créer un nouveau module à partir d'une **copie du modèle** de module `fr_template`
     ```bash
 cd jarvis/store/
-cp -R fr_template/ fr_time/
+cp -R fr_template fr_time
 cd fr_time/
     ```
 
