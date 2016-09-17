@@ -6,7 +6,7 @@
 ![image](https://cloud.githubusercontent.com/assets/11017174/18419970/84e179a8-7867-11e6-9da3-f326a1136964.png)
 3. Créer un nouveau module à partir d'une **copie du modèle** de module `fr_template`
     ```bash
-cd jarvis/store/
+cd jarvis/store/all/
 cp -R fr_template fr_time
 cd fr_time/
     ```
