@@ -19,9 +19,9 @@ Le store est accessible depuis le menu principal
 ![image](https://cloud.githubusercontent.com/assets/11017174/18419970/84e179a8-7867-11e6-9da3-f326a1136964.png)
 3. Créer un nouveau module à partir d'une **copie du modèle** de module `fr_template`
     ```bash
-cd jarvis/store/all/
-cp -R fr_template fr_time
-cd fr_time/
+cd jarvis/store/
+cp -R fr_template all/fr_time
+cd all/fr_time/
     ```
 
 4. Modifier `info.md`:
@@ -54,7 +54,7 @@ et utilisez-les ainsi dans vos commandes:
     ```
     >Lors de l'installation du plugin, l'utilisateur sera invité à renseigner ces variables
 
-7. Testez, testez, testez...
+7. Testez (Lancez Jarvis, installez votre plugin depuis le store...)
 8. Pour publier votre plugin sur le store, **committez** d'abord vos changements  
 ![image](https://cloud.githubusercontent.com/assets/11017174/18420107/562368e8-786b-11e6-8477-504424ec634f.png)
 9. Puis cliquer sur **Pull Request**  
