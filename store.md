@@ -20,8 +20,8 @@ Le store est accessible depuis le menu principal
 3. Créer un nouveau module à partir d'une **copie du modèle** de module `fr_template`
     ```bash
 cd jarvis/store/
-cp -R fr_template all/fr_time
-cd all/fr_time/
+cp -R fr_template all/fr_YOURPLUGIN
+cd all/fr_YOURPLUGIN/
     ```
 
 4. Modifier `info.md`:
