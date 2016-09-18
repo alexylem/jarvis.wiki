@@ -1,5 +1,7 @@
 # Bienvenue!
 
+> 👍 [Le store](store) de plugins est ouvert!
+
 **Jarvis** est un assistant vocal ultra-léger et multilingue.
 
 > Une question? un problème? [cliquez ici](support)
