@@ -1,4 +1,17 @@
-# Soumettre un plugin sur le store
+# Store
+
+Le Store vous permet et trouver et d'installer des commandes créées par d'autres utilisateurs de Jarvis.
+Tous les plugins disponibles sur le store sont libres et gratuits!
+
+1. [Installer un plugin](#installer-un-plugin)
+2. [Soumettre un plugin](#soumettre-un-plugin)
+
+# Installer un plugin
+
+Le store est accessible depuis le menu principal  
+![image](https://cloud.githubusercontent.com/assets/11017174/18614627/3f8d0f72-7d92-11e6-85e5-f0a72296a5ad.png)
+
+# Soumettre un plugin
 
 1. [Aller sur le repo](https://github.com/alexylem/jarvis) et cliquer sur le bouton **Fork**  
 ![image](https://cloud.githubusercontent.com/assets/11017174/18419944/47372fbc-7867-11e6-85ff-e77f5c31b228.png)
