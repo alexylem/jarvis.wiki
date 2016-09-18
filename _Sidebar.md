@@ -8,6 +8,7 @@
 **[Synthèse vocale](tts)**  
 **[Commandes](commands)**  
 **[Évènements déclencheurs](events)**  
+**[Store](store)**  
 **[Hooks](hooks)**  
 **[Question fréquentes](faq)**  
 **[Support](support)**  
