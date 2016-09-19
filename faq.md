@@ -11,7 +11,7 @@
 > Google Cloud Speech API is in preview phase, once live will be used by Jarvis
 
 * Est-il possible de faire une request `http GET` avec Jarvis?
-> Oui `*DO*THAT*==wget -qO /dev/null "http://you_http_request" & say "Done"`
+> Oui `*DO*THAT*==wget -qO /dev/null "http://you_http_request" && say "Done"`
 
 * Que veulent dire les caractères `-` `?` `.` et `#` qui s'affichent quand je parle?
 > `-` le son détecté était trop court (si en attente d'entendre "JARVIS")  
