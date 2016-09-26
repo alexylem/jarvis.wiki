@@ -12,7 +12,7 @@
 
 ## Merci aux contributeurs
 
-[Esteban](https://github.com/physicien), [Patrick](https://github.com/patrick95470), [Sebastien Cabot](https://github.com/sebascabot), [Smanar](https://github.com/Smanar), [Devauxa](https://github.com/devauxa)
+[Esteban](https://github.com/physicien), [Patrick](https://github.com/patrick95470), [Sebastien Cabot](https://github.com/sebascabot), [Smanar](https://github.com/Smanar), [Devauxa](https://github.com/devauxa), [Jbellue](https://github.com/jbellue)
 
 ## Merci aux stargazers
 
