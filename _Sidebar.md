@@ -13,4 +13,4 @@
 **[Question fréquentes](faq)**  
 **[Support](support)**  
 **[Remerciements](credits)**  
-:speech_balloon: **<a href="http://alexylem.github.io/jarvis/disqus.html" target="_blank">Discussion</a>**  
+:speech_balloon: **<a href="http://domotiquefacile.fr/jarvis/content/disqus" target="_blank">Discussion</a>**  
