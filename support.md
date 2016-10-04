@@ -6,7 +6,7 @@
 
 1. La majorité des questions est adressée dans ce wiki. Merci de d'abord le lire 😄 
 2. Ensuite, vérifier les [Question fréquemment posées](faq)
-2. Enfin, poser une question dans le [fil de discussion](http://alexylem.github.io/jarvis/disqus.html)
+2. Enfin, poser une question dans le [fil de discussion](http://domotiquefacile.fr/jarvis/content/disqus)
 
 ## Un problème avec Jarvis?
 
@@ -30,7 +30,7 @@
 * Partagez [mes videos de Jarvis](https://www.youtube.com/watch?v=27E_BK1rUKI&list=PLrwMjL8c6LcrQvVeE0hCUar4R5RUw4B2r) avec vos amis
 * Parlez-en autour de vous
 * [Marquez le Repo comme favori](https://github.com/alexylem/jarvis) sur GitHub - Voir [les Stargazers](https://github.com/alexylem/jarvis/stargazers)
-* Aidez-moi à [répondre aux questions](https://disqus.com/home/discussion/coinche/jarvis/) sur le fil de discussion
+* Aidez-moi à [répondre aux questions](http://domotiquefacile.fr/jarvis/content/disqus) sur le fil de discussion
 * 🍺  [Payez moi une bière](https://www.paypal.com/fr/webapps/mpp/send-money-online) (alexandre point mely arobase gmail point com) - Voir [les donateurs](credits)
 
 ## Me contacter
