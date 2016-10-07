@@ -28,5 +28,5 @@ Puis sélectionnez l'option **Install**.
 # Soumettre un plugin
 
 Le nouveau WebStore est bientôt disponible.
-Voici la nouvelle procédure pour créer et publier des plugins pour Jarvis:
+Voici la nouvelle procédure pour créer et publier des plugins pour Jarvis:  
 http://domotiquefacile.fr/jarvis/content/publish-your-plugin
