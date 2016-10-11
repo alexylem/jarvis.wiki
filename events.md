@@ -41,4 +41,11 @@ Jarvis utilise `crontab` pour planifier la surveillance et les notifications. [C
     @midnight                               wget -qO /dev/null "http://mywebsite.com/backup"
 ```
 
+Vous pouvez facilement planifier des commandes en les invoquant directement depuis les Events:
+```bash
+    0       8       *       *       *       ~/jarvis/jarvis.sh -x "quelle est la météo?" # needs weather plugin
+    0       7-21    *       *       *       ~/jarvis/jarvis.sh -x "quelle heure est-il?" # needs time plugin
+    1       7-21    *       *       *       ~/jarvis/jarvis.sh -x "vérifie mes emails" # needs gmail plugin
+```
+
 Voir aussi: [Commandes](commands)
