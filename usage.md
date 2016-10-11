@@ -26,7 +26,10 @@ $> ./jarvis.sh -h
     -h  display this help
     -l  directly listen for one command (ex: launch from physical button)
     -n  directly start jarvis without menu
+    -p  install plugin, ex: jarvis.sh -p https://github.com/alexylem/time
     -s  just say something and exit, ex: jarvis.sh -s "hello world"
+    -x  execute order, ex: jarvis.sh -x "switch on lights"
+    
 ```
 
 Etape suivante: [Commandes](commands)
