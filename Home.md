@@ -1,2 +1,3 @@
-Jarvis wiki & plugins are now at:
+Overview, Documentation & Plugins available at:
+
 http://domotiquefacile.fr/jarvis
