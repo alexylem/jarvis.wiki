@@ -1,3 +1,3 @@
 Overview, Documentation & Plugins available at:
 
-http://domotiquefacile.fr/jarvis
+https://www.openjarvis.com/
